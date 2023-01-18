@@ -52,3 +52,6 @@ The Generic Language plugin has two functions. Firstly, it acts as a template fo
 * All server messages will be in English
 * Singularization will just return the requested word unchanged
 * There will be no synonyms
+
+## Next Steps
+When you have created and deployed your language plugin we would invite you to include the DLL in the PxStat project at https://github.com/CSOIreland/PxStat
